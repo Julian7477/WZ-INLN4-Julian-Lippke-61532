@@ -1,0 +1,5 @@
+Imię: Julian
+Numer albumu: 61532
+Przedmiot: Zarządzanie projektem IT
+Gałąź: MOJ-PROJEKT-61532-Utworzenie-repo
+Dodanie pliku tekstowego z danymi studenta
